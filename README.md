@@ -69,6 +69,8 @@ node compare.js express fastify koa hapi
 - [awesome-web-scraping-2026](https://github.com/spinov001-art/awesome-web-scraping-2026) — 77+ data collection tools
 - [free-apis-list](https://github.com/spinov001-art/free-apis-list) — 200+ free APIs
 - [openalex-research-tools](https://github.com/spinov001-art/openalex-research-tools) — Search 250M+ research papers
+- [free-security-apis-toolkit](https://github.com/spinov001-art/free-security-apis-toolkit) — 5 security APIs in one toolkit
+- [python-supply-chain-scanner](https://github.com/spinov001-art/python-supply-chain-scanner) — Scan Python deps for risks
 
 ## License
 
